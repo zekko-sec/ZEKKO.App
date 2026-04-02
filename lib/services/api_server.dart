@@ -8,7 +8,7 @@ class ApiService {
     if (kIsWeb) {
       return "https://zekkoapp-production.up.railway.app"; // Web
     } else {
-      return "http://10.0.2.2:5000"; // Emulator
+      return "https://zekkoapp-production.up.railway.app"; // Emulator
     }
   }
 
